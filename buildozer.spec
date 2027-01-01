@@ -9,7 +9,7 @@ requirements = python3,kivy
 orientation = portrait
 fullscreen = 1
 android.archs = arm64-v8a, armeabi-v7a
-
+icon.filename = IMG-20270101-WA8544.jpg
 [buildozer]
 log_level = 2
 warn_on_root = 1
